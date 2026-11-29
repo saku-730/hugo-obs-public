@@ -10,6 +10,7 @@ type: chapter
 - [Network]({{% relref "/50_Manual_1/54_IT/Network" %}})
 - [PostgreSQL]({{% relref "/50_Manual_1/54_IT/PostgreSQL" %}})
 - [RDF]({{% relref "/50_Manual_1/54_IT/RDF" %}})
+- [Wireshark]({{% relref "/50_Manual_1/54_IT/Wireshark" %}})
 - [データベース一般]({{% relref "/50_Manual_1/54_IT/データベース一般" %}})
 - [バックアップ]({{% relref "/50_Manual_1/54_IT/バックアップ" %}})
 - [要件定義]({{% relref "/50_Manual_1/54_IT/要件定義" %}})
