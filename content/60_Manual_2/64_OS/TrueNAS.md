@@ -5,7 +5,7 @@ tags:
   - NAS
   - ネットワーク
 created: 2025-06-01
-updated: 2026-11-12
+updated: 2026-12-03
 ---
 [TrueNAS - 192.168.2.161](http://192.168.2.161/ui/dashboard)
 
@@ -40,7 +40,7 @@ sudo apt install nfs-common cifs-utils
 ```
 
 ```bash
-sudo mount.cifs //192.168.2.99/<SMBのName> <マウントする先のパス /mnt/nasとか>   -o username=saku,vers=3.0,uid=$(id -u),gid=$(id -g),iocharset=utf8
+sudo mount.cifs //192.168.3.100/<SMBのName> <マウントする先のパス /mnt/nasとか>   -o username=saku,vers=3.0,uid=$(id -u),gid=$(id -g),iocharset=utf8
 ```
 
 ↑これでマウント確認とれたら、fstabで自動マウント設定。
@@ -48,8 +48,7 @@ sudo mount.cifs //192.168.2.99/<SMBのName> <マウントする先のパス /mnt
 `/etc/fstab`を編集して以下を追記
 
 ```
-//192.168.2.99/share8TB-1 /mnt/truenas cifs credentials=/home/saku/.smbcredentials,vers=3.0,uid=1000,gid=1000,iochar  
-set=utf8,rw,nofail,_netdev,x-systemd.automount 0 0
+//192.168.3.100/HDD-2TB-1 /mnt/truenas cifs credentials=/home/saku/.smbcredentials,vers=3.0,uid=1000,gid=1000,iocharset=utf8,rw,nofail,_netdev,x-systemd.automount 0 0
 ```
 
 `.smbcredentials`は以下の形式。
