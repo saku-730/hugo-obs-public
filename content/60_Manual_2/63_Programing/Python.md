@@ -3,7 +3,7 @@ title: Python
 tags:
   - 2024/06
 created: 2024-06-15
-updated: 2026-10-08
+updated: 2026-12-11
 ---
 クソみたいな環境でおなじみ。
 
@@ -77,7 +77,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 プロジェクト作成
 
 ```bash
-uv init
+uv init  <プロジェクト名> -p 3.13 ←Python バージョン名
 ```
 
 パッケージインストール
